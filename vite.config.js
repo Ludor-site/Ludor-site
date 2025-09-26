@@ -1,7 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
+// 👇 Ajusta la base para que GitHub Pages sirva tu sitio desde /Ludor-site/
 export default defineConfig({
   plugins: [react()],
+  base: '/Ludor-site/',
 })
